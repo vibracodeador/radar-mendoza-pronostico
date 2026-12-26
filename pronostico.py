@@ -368,7 +368,7 @@ def armar(salida, wrf, icon, plazos, antes=None):
 #   lo ve la página (su /api/rma19), alrededor de él y sin sus ecos fijos (rma19-fijos.png, ver «fijos»). La columna
 #   «radar» dice cuál se usó: las dos medidas no son comparables entre sí (otro lugar, otro alcance, otro radar).
 
-RADAR_API = "https://radar-mendoza.vercel.app/api"
+RADAR_API = "https://radartormentas.app/api"
 FILTRO = 3  # La versión del filtro de ruido que pide la página (FILTRO en src/radar/cuadros.ts).
 REPUESTO = 1  # La versión del repuesto que pide la página (REPUESTO en src/radar/cuadros.ts).
 FIJOS = Path(__file__).with_name("rma19-fijos.png")
